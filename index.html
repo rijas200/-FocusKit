@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A free all-in-one productivity toolkit with calculator, notes, tasks, word counter and unit converter.">
+  <title>FocusKit — Productivity Toolkit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">✦ FocusKit</a>
+    <span class="tag">FREE PRODUCTIVITY TOOLS</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">YOUR DAILY DIGITAL TOOLKIT</p>
+      <h1>Less clutter.<br><span>More productivity.</span></h1>
+      <p>Simple, useful tools to help you get things done.</p>
+    </section>
+
+    <section class="tools">
+      <article class="card">
+        <h2>🧮 Calculator</h2>
+        <input id="calcDisplay" class="display" value="0" readonly>
+        <div class="calc-grid">
+          <button data-calc="7">7</button><button data-calc="8">8</button>
+          <button data-calc="9">9</button><button class="operator" data-calc="/">÷</button>
+          <button data-calc="4">4</button><button data-calc="5">5</button>
+          <button data-calc="6">6</button><button class="operator" data-calc="*">×</button>
+          <button data-calc="1">1</button><button data-calc="2">2</button>
+          <button data-calc="3">3</button><button class="operator" data-calc="-">−</button>
+          <button data-calc="0">0</button><button data-calc=".">.</button>
+          <button class="clear" data-calc="clear">C</button>
+          <button class="operator" data-calc="+">+</button>
+          <button class="equal" data-calc="=">=</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>✍️ Word Counter</h2>
+        <textarea id="wordInput" placeholder="Type or paste your text here..."></textarea>
+        <div class="stats">
+          <div><strong id="words">0</strong><small>Words</small></div>
+          <div><strong id="characters">0</strong><small>Characters</small></div>
+          <div><strong id="sentences">0</strong><small>Sentences</small></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>✅ Task Manager</h2>
+        <form id="taskForm" class="input-row">
+          <input id="taskInput" placeholder="Add a new task..." required>
+          <button class="primary" type="submit">Add</button>
+        </form>
+        <ul id="taskList" class="task-list"></ul>
+        <button id="clearTasks" class="text-button">Clear completed</button>
+      </article>
+
+      <article class="card">
+        <h2>📝 Quick Notes</h2>
+        <textarea id="notes" placeholder="Write your notes here..."></textarea>
+        <p id="saveStatus" class="muted">Your notes are saved automatically.</p>
+      </article>
+
+      <article class="card">
+        <h2>📐 Unit Converter</h2>
+        <label for="unitValue">Value</label>
+        <input type="number" id="unitValue" value="1">
+        <div class="input-row">
+          <select id="unitType">
+            <option value="km">Kilometers → Miles</option>
+            <option value="mi">Miles → Kilometers</option>
+            <option value="kg">Kilograms → Pounds</option>
+            <option value="lb">Pounds → Kilograms</option>
+            <option value="cm">Centimeters → Inches</option>
+            <option value="in">Inches → Centimeters</option>
+            <option value="c">Celsius → Fahrenheit</option>
+            <option value="f">Fahrenheit → Celsius</option>
+          </select>
+        </div>
+        <div class="result" id="unitResult">1.00</div>
+      </article>
+
+      <article class="card about">
+        <h2>🚀 About FocusKit</h2>
+        <p>A free collection of everyday productivity tools. No account, no complicated setup, just useful tools in one place.</p>
+        <p class="muted">Made for everyone. Open source forever.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>© 2026 FocusKit · Open Source · MIT License</footer>
+  <script src="script.js"></script>
+</body>
+</html>
